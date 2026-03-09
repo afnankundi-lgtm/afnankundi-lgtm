@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Muhammad Afnan 👋
 
-<!--
-**afnankundi-lgtm/afnankundi-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+📊 Aspiring Data Analyst | Future Data Scientist & AI Engineer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+**Programming & Data Analysis**
+- Python (Pandas, NumPy, Matplotlib)
+- SQL
+- PostgreSQL
+  
+**Data & Visualization Tools**
+- Microsoft Excel
+- Power BI
+- Tableau
+
+**Data Analysis Skills**
+- Data Analysis
+- Data Visualization
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+
+---
+
+## Currently Learning
+- Data Science
+- Machine Learning
+- Artificial Intelligence (AI)
+- Advanced Data Visualization
+
+---
+
+## Professional Skills
+- Problem Solving
+- Communication
+- Teamwork
+- Analytical Thinking
+- Critical Thinking
+
+---
+
+## Career Goal
+To develop strong expertise in Data Analysis, Data Science, and Artificial Intelligence while working on real-world data projects and solving practical problems.
