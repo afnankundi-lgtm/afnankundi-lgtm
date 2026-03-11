@@ -11,9 +11,11 @@
 - Python (Pandas, NumPy, Matplotlib)
 - SQL
 - PostgreSQL
+- Mysql
   
 **Data & Visualization Tools**
 - Microsoft Excel
+- Google sheet
 - Power BI
 - Tableau
 
