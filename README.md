@@ -1,48 +1,72 @@
 # Hi, I'm Muhammad Afnan 👋
 
-🎓 Computer Science Student  
-📊 Aspiring Data Analyst | Future Data Scientist & AI Engineer  
+📊 Data Analyst  
+📈 Building data-driven solutions with Excel, Python, SQL, and Power BI  
+🤖 Currently learning Data Science, AI Automation, Cloud Computing, and Scikit-learn
 
 ---
 
 ## Technical Skills
 
-**Programming & Data Analysis**
-- Python (Pandas, NumPy, Matplotlib)
-- SQL
-- PostgreSQL
-- Mysql
-  
-**Data & Visualization Tools**
+### Data Analytics
 - Microsoft Excel
-- Google sheet
+- SQL
+- Python
 - Power BI
 - Tableau
+- Google Sheets
 
-**Data Analysis Skills**
-- Data Analysis
-- Data Visualization
+### Python Libraries
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+### Data Analysis
+- Data Cleaning
+- Data Preprocessing
 - Exploratory Data Analysis (EDA)
+- Data Visualization
 - Statistical Analysis
+- Dashboard Development
+- Business Intelligence
+
+### Development Tools
+- Jupyter Notebook
+- Visual Studio Code
+- Git
+- GitHub
 
 ---
 
 ## Currently Learning
+
 - Data Science
 - Machine Learning
-- Artificial Intelligence (AI)
-- Advanced Data Visualization
+- AI Automation
+- Cloud Computing
+- Scikit-learn
 
 ---
 
 ## Professional Skills
+
 - Problem Solving
+- Critical Thinking
+- Analytical Thinking
 - Communication
 - Teamwork
-- Analytical Thinking
-- Critical Thinking
+- Time Management
 
 ---
 
 ## Career Goal
-To develop strong expertise in Data Analysis, Data Science, and Artificial Intelligence while working on real-world data projects and solving practical problems.
+
+To build expertise in Data Analytics, Data Science, AI Automation, and Cloud Computing by developing real-world projects and delivering data-driven solutions that create business value.
+
+---
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/your-profile
+- Email: your.email@example.com
