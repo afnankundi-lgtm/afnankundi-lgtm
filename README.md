@@ -68,5 +68,5 @@ To build expertise in Data Analytics, Data Science, AI Automation, and Cloud Com
 
 ## Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/your-profile
-- Email: your.email@example.com
+- https://www.linkedin.com/in/muhammmad-afnan-ai-dataanalyst/
+- m.afnan.ai.analytics@gmail.com
